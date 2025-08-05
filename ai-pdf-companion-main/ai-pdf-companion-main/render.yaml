@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: ai-pdf-companion
+    env: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_VERSION
+        value: 18
+      - key: NEXT_PUBLIC_GROQ_API_KEY
+        sync: false # Set this in the Render dashboard for security
+    autoDeploy: true
+    branch: main
+    rootDir: . 

@@ -1,0 +1,38 @@
+{
+  "name": "newpdf",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/copy-worker.js && next dev",
+    "build": "node scripts/copy-worker.js && next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@huggingface/inference": "^4.4.0",
+    "@types/fabric": "^5.3.10",
+    "@types/node": "^20.11.24",
+    "@types/react": "^18.2.61",
+    "@types/react-dom": "^18.2.19",
+    "autoprefixer": "^10.4.18",
+    "eslint": "^8.57.0",
+    "eslint-config-next": "14.1.0",
+    "fabric": "^5.5.2",
+    "groq-sdk": "^0.3.0",
+    "lucide-react": "^0.525.0",
+    "next": "14.1.0",
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^3.11.174",
+    "postcss": "^8.4.35",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-dropzone": "^14.2.3",
+    "react-pdf": "^10.0.1",
+    "tailwindcss": "^3.4.1",
+    "tesseract.js": "^6.0.1",
+    "typescript": "^5.3.3"
+  },
+  "devDependencies": {
+    "@types/pdfjs-dist": "^2.10.377"
+  }
+}
